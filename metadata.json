@@ -1,0 +1,7 @@
+{
+  "name": "Vintage Web Camera",
+  "description": "A minimalist, vintage-style web camera application that allows you to apply modern filters to your photos and download them.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
